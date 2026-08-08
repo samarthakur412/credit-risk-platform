@@ -1,6 +1,8 @@
-# \U0001F3E6 Enterprise Loan Default & Credit Risk Intelligence Platform
+# Enterprise Loan Default & Credit Risk Intelligence Platform
 
 **An end-to-end credit risk decision-support system** — from raw applicant data to an explainable, calibrated approval recommendation, served through a production API and an interactive underwriting dashboard.
+<img width="1860" height="944" alt="image" src="https://github.com/user-attachments/assets/7c53ac4c-6c29-4a2f-b16d-0be188392c61" />
+
 
 Built to mirror how a retail-lending risk team actually works: multiple candidate models benchmarked on both *discrimination and calibration*, SHAP-based reason codes instead of a black-box score, an internal 300–900 credit score built with the same points-to-double-odds method behind real bureau scores, and a policy-overlay decision engine — not just a `.predict()` call.
 
@@ -337,6 +339,6 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-**[Your Name]** — [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/YOUR_USERNAME) · [Email](mailto:you@example.com)
+**samarjeet singh** — [LinkedIn](https://www.linkedin.com/in/samarjeet-singh-1908551b7) · [GitHub]([https://github.com/YOUR_USERNAME](https://github.com/samarthakur412)) · [Email](sammarjeet.412@gmail.com)
 
 *Built as a portfolio project demonstrating end-to-end credit risk modeling: from data generation through explainable, calibrated, policy-governed decisioning to production API + dashboard deployment.*
