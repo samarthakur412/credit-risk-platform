@@ -1,0 +1,10 @@
+{
+  "model": "xgboost",
+  "brier_before": 0.1416,
+  "brier_after": 0.0952,
+  "auc_before": 0.8775,
+  "auc_after": 0.8781,
+  "mean_predicted_pd_before": 0.3742,
+  "mean_predicted_pd_after": 0.1914,
+  "true_base_rate": 0.1892
+}

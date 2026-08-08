@@ -1,0 +1,25 @@
+feature,information_value,strength
+debt_to_income_ratio,0.7255,Suspicious (check leakage)
+front_end_dti,0.6203,Suspicious (check leakage)
+delinquencies_2yrs,0.44,Strong
+loan_to_income_ratio,0.4372,Strong
+estimated_emi,0.4155,Strong
+interest_rate_pct,0.3104,Strong
+credit_utilization_pct,0.2694,Medium
+loan_amount,0.2272,Medium
+loan_term_months,0.1915,Medium
+credit_history_length_years,0.1272,Medium
+loan_purpose,0.1192,Medium
+existing_monthly_debt,0.0707,Weak
+employment_length_years,0.0695,Weak
+num_credit_inquiries_6m,0.0617,Weak
+savings_balance,0.0449,Weak
+public_records,0.0436,Weak
+age,0.018,Not useful
+bankruptcy_flag,0.0033,Not useful
+num_open_accounts,0.0014,Not useful
+monthly_income,0.0008,Not useful
+num_dependents,0.0005,Not useful
+residence_years,0.0005,Not useful
+employment_type,0.0002,Not useful
+home_ownership,0.0002,Not useful

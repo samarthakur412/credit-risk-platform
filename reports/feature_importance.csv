@@ -1,0 +1,16 @@
+feature,importance,feature_label
+delinquencies_2yrs,0.15561385,Missed payments (last 2 years)
+debt_to_income_ratio,0.15357664,Debt-to-income ratio
+interest_rate_pct,0.088396475,Interest rate
+credit_utilization_pct,0.0693199,Credit utilization
+front_end_dti,0.066070154,Loan payment-to-income ratio
+loan_to_income_ratio,0.064204715,Loan-to-income ratio
+credit_history_length_years,0.04869847,Credit history length
+public_records,0.04716213,Public derogatory records
+num_credit_inquiries_6m,0.04581064,Recent credit inquiries
+employment_length_years,0.035112273,Employment length
+loan_term_months,0.02216839,Loan term
+loan_amount,0.018781723,Loan amount
+bankruptcy_flag,0.017865125,Bankruptcy history
+savings_balance,0.017446548,Savings balance
+estimated_emi,0.015320886,Estimated EMI

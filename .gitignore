@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# --- Data & model artifacts (regeneratable via the pipeline, kept out of
+#     git history to keep the repo lightweight -- see README "Quick Start") ---
+data/raw/loan_applications.csv
+data/processed/*
+!data/processed/.gitkeep
+models/*.pkl
+!models/.gitkeep
+
+# --- Reports: keep the small CSV/JSON summaries and figures (used by the
+#     README), ignore anything regenerated in bulk ---
+reports/scored_portfolio.csv
+
+# --- Streamlit / Jupyter ---
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+
+# --- Testing / tooling ---
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# --- Env / secrets ---
+.env
+*.pem

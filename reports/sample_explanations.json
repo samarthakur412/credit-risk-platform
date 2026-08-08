@@ -1,0 +1,131 @@
+{
+  "low_risk": {
+    "predicted_pd": 0.0,
+    "credit_score": 900,
+    "risk_band": "Very Low Risk",
+    "decision": "Approve",
+    "top_reasons": [
+      {
+        "feature": "Debt-to-income ratio",
+        "raw_feature": "debt_to_income_ratio",
+        "shap_value": -1.4176,
+        "contribution_pct": -27.1,
+        "direction": "decreased risk"
+      },
+      {
+        "feature": "Credit history length",
+        "raw_feature": "credit_history_length_years",
+        "shap_value": -1.1383,
+        "contribution_pct": -21.8,
+        "direction": "decreased risk"
+      },
+      {
+        "feature": "Loan-to-income ratio",
+        "raw_feature": "loan_to_income_ratio",
+        "shap_value": -0.7275,
+        "contribution_pct": -13.9,
+        "direction": "decreased risk"
+      },
+      {
+        "feature": "Credit utilization",
+        "raw_feature": "credit_utilization_pct",
+        "shap_value": -0.4821,
+        "contribution_pct": -9.2,
+        "direction": "decreased risk"
+      },
+      {
+        "feature": "Missed payments (last 2 years)",
+        "raw_feature": "delinquencies_2yrs",
+        "shap_value": -0.4542,
+        "contribution_pct": -8.7,
+        "direction": "decreased risk"
+      }
+    ]
+  },
+  "high_risk": {
+    "predicted_pd": 1.0,
+    "credit_score": 300,
+    "risk_band": "Very High Risk",
+    "decision": "Reject",
+    "top_reasons": [
+      {
+        "feature": "Debt-to-income ratio",
+        "raw_feature": "debt_to_income_ratio",
+        "shap_value": 1.5212,
+        "contribution_pct": 26.9,
+        "direction": "increased risk"
+      },
+      {
+        "feature": "Credit utilization",
+        "raw_feature": "credit_utilization_pct",
+        "shap_value": 0.9264,
+        "contribution_pct": 16.4,
+        "direction": "increased risk"
+      },
+      {
+        "feature": "Credit history length",
+        "raw_feature": "credit_history_length_years",
+        "shap_value": 0.8807,
+        "contribution_pct": 15.6,
+        "direction": "increased risk"
+      },
+      {
+        "feature": "Recent credit inquiries",
+        "raw_feature": "num_credit_inquiries_6m",
+        "shap_value": 0.6252,
+        "contribution_pct": 11.1,
+        "direction": "increased risk"
+      },
+      {
+        "feature": "Missed payments (last 2 years)",
+        "raw_feature": "delinquencies_2yrs",
+        "shap_value": 0.5387,
+        "contribution_pct": 9.5,
+        "direction": "increased risk"
+      }
+    ]
+  },
+  "median_risk": {
+    "predicted_pd": 0.083,
+    "credit_score": 650,
+    "risk_band": "Medium Risk",
+    "decision": "Review",
+    "top_reasons": [
+      {
+        "feature": "Credit utilization",
+        "raw_feature": "credit_utilization_pct",
+        "shap_value": -0.6976,
+        "contribution_pct": -34.5,
+        "direction": "decreased risk"
+      },
+      {
+        "feature": "Missed payments (last 2 years)",
+        "raw_feature": "delinquencies_2yrs",
+        "shap_value": -0.5668,
+        "contribution_pct": -28.0,
+        "direction": "decreased risk"
+      },
+      {
+        "feature": "Loan-to-income ratio",
+        "raw_feature": "loan_to_income_ratio",
+        "shap_value": 0.1599,
+        "contribution_pct": 7.9,
+        "direction": "increased risk"
+      },
+      {
+        "feature": "Recent credit inquiries",
+        "raw_feature": "num_credit_inquiries_6m",
+        "shap_value": 0.1459,
+        "contribution_pct": 7.2,
+        "direction": "increased risk"
+      },
+      {
+        "feature": "Debt-to-income ratio",
+        "raw_feature": "debt_to_income_ratio",
+        "shap_value": 0.0757,
+        "contribution_pct": 3.7,
+        "direction": "increased risk"
+      }
+    ]
+  }
+}

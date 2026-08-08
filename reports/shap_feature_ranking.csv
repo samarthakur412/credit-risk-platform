@@ -1,0 +1,16 @@
+feature,feature_label,mean_abs_shap
+debt_to_income_ratio,Debt-to-income ratio,0.65319765
+delinquencies_2yrs,Missed payments (last 2 years),0.6188321
+credit_utilization_pct,Credit utilization,0.44009742
+credit_history_length_years,Credit history length,0.33731422
+loan_to_income_ratio,Loan-to-income ratio,0.2834348
+employment_length_years,Employment length,0.27689525
+num_credit_inquiries_6m,Recent credit inquiries,0.24603719
+public_records,Public derogatory records,0.12899196
+interest_rate_pct,Interest rate,0.09236827
+savings_balance,Savings balance,0.08456015
+front_end_dti,Loan payment-to-income ratio,0.08027233
+loan_amount,Loan amount,0.039217006
+existing_monthly_debt,Existing monthly debt,0.017189251
+bankruptcy_flag,Bankruptcy history,0.01654871
+estimated_emi,Estimated EMI,0.011145958

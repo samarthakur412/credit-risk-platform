@@ -1,0 +1,36 @@
+# Dockerfile.dashboard — Credit Risk Intelligence Dashboard (Streamlit)
+FROM python:3.11-slim AS base
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY src/ ./src/
+COPY api/ ./api/
+COPY dashboard/ ./dashboard/
+COPY models/ ./models/
+COPY reports/ ./reports/
+COPY data/raw/loan_applications.csv ./data/raw/loan_applications.csv
+
+RUN useradd --create-home appuser && chown -R appuser:appuser /app
+USER appuser
+
+# The dashboard's What-If Simulator calls the API service by name inside
+# docker-compose's network; override at runtime for other setups.
+ENV CREDIT_API_URL=http://api:8000
+
+EXPOSE 8501
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')" || exit 1
+
+CMD ["streamlit", "run", "dashboard/app.py", "--server.port=8501", "--server.address=0.0.0.0", "--server.headless=true"]
