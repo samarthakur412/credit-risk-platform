@@ -12,7 +12,6 @@ env/
 data/raw/loan_applications.csv
 data/processed/*
 !data/processed/.gitkeep
-models/*.pkl
 !models/.gitkeep
 
 # --- Reports: keep the small CSV/JSON summaries and figures (used by the
